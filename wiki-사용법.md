@@ -12,3 +12,4 @@ github wiki는 기본 바탕은 [Markdown](https://ko.wikipedia.org/wiki/%EB%A7%
 Markdown 참고 사이트
 
 * [demun(대문블로그)](http://demun.tistory.com/search/%5Bgithub%20%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4%5D)
+* [Github에서 README(.md) 작성하기(Markdown 문법)](https://teragoon.wordpress.com/2012/04/04/github%EC%97%90%EC%84%9C-readmemd-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0markdown-%EB%AC%B8%EB%B2%95/)
