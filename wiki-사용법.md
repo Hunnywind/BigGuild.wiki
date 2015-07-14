@@ -10,4 +10,4 @@ github wiki는 [Markdown](https://ko.wikipedia.org/wiki/%EB%A7%88%ED%81%AC%EB%8B
 ***
 Markdown 참고 사이트
 
-[demun(대문블로그)](http://demun.tistory.com/search/%5Bgithub%20%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4%5D)
+* [demun(대문블로그)](http://demun.tistory.com/search/%5Bgithub%20%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4%5D)
