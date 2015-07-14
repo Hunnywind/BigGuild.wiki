@@ -1,7 +1,7 @@
 wiki를 작성하기 위한 사용법을 적어놓는 페이지 입니다.  
 각 페이지를 작성하기 위한 작성 규칙을 정하거나, wiki의 각종 기능들을 사용하기 위한 문법을 정리해 놓는 곳입니다.
 
-github wiki는 [Markdown](https://ko.wikipedia.org/wiki/%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4)을 사용합니다.
+github wiki는 [Markdown](https://ko.wikipedia.org/wiki/%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4)을 사용합니다.(다만, 기존의 Markdown과는 기능이 조금 다르다고 한다.)
 
 * 작성 규칙
 * 문법
