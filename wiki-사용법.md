@@ -5,7 +5,7 @@ github wiki는 기본 바탕은 [Markdown](https://ko.wikipedia.org/wiki/%EB%A7%
 거기서, 조금 변형된 [GitHub Flavored Markdown(GFM)](https://help.github.com/articles/github-flavored-markdown/)을 사용합니다.
 
 * 작성 규칙
-* 문법
+* [문법](https://github.com/Hunnywind/BigGuild/wiki/%EB%AC%B8%EB%B2%95)
 * [페이지 생성](https://github.com/Hunnywind/BigGuild/wiki/%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%83%9D%EC%84%B1)
 
 ***
