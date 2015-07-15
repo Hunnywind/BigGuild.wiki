@@ -8,7 +8,7 @@
 * MapManager
 
 ##씬 목록
-* [NormalScene](https://github.com/Hunnywind/BigGuild/wiki/NormalScene)
+* [MainScene](https://github.com/Hunnywind/BigGuild/wiki/MainScene)
 * MemberScene
 * StructScene
 * DetailScene
