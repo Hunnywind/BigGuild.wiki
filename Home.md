@@ -6,3 +6,9 @@
 * [Member](https://github.com/Hunnywind/BigGuild/wiki/Member)
 * GuildMemberManager
 * MapManager
+
+##씬 목록
+* NormalScene
+* MemberScene
+* StructScene
+* DetailScene
