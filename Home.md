@@ -9,6 +9,6 @@
 
 ##씬 목록
 * [MainScene](https://github.com/Hunnywind/BigGuild/wiki/MainScene)
-* MemberScene
+* [MemberScene](https://github.com/Hunnywind/BigGuild/wiki/MemberScene)
 * StructScene
 * DetailScene
