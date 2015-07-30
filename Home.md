@@ -12,3 +12,5 @@
 * [MemberScene](https://github.com/Hunnywind/BigGuild/wiki/MemberScene)
 * StructScene
 * DetailScene
+
+##회의 내용
