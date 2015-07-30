@@ -14,5 +14,5 @@
 * DetailScene
 
 ##회의 내용
-* 진화
+* [진화] (https://github.com/Hunnywind/BigGuild/wiki/%EC%A7%84%ED%99%94)
 * 임무
