@@ -15,4 +15,4 @@
 
 ##회의 내용
 * [진화] (https://github.com/Hunnywind/BigGuild/wiki/%EC%A7%84%ED%99%94)
-* 임무
+* [임무] (https://github.com/Hunnywind/BigGuild/wiki/%EC%9E%84%EB%AC%B4)
