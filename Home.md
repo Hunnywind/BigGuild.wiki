@@ -2,6 +2,10 @@
 ##Github wiki 사용법
 * [wiki 사용법](https://github.com/Hunnywind/BigGuild/wiki/wiki-%EC%82%AC%EC%9A%A9%EB%B2%95)
 
+## 사용된 C++11 문법
+enum class - [[C++11] Scoped / Strongly typed enumeration](http://egloos.zum.com/sweeper/v/2996830)
+lambda - [C++ 0x : lambda-01 → 람다의 기본 및 사용법](http://egloos.zum.com/frompt/v/2767144)
+
 ##클래스 목록
 * [Member](https://github.com/Hunnywind/BigGuild/wiki/Member)
 * GuildMemberManager
