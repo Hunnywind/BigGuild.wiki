@@ -26,3 +26,4 @@
 
 ##다운로드
 * [마임맨] (https://www.dropbox.com/s/ku0a1bozvoav0vf/Pokemon_122.gif?dl=0)
+* [151마리] (https://www.dropbox.com/s/odjohzuj3t5bt2o/151.7z?dl=0)
