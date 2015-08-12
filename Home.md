@@ -23,3 +23,6 @@
 * [진화] (https://github.com/Hunnywind/BigGuild/wiki/%EC%A7%84%ED%99%94)
 * [임무] (https://github.com/Hunnywind/BigGuild/wiki/%EC%9E%84%EB%AC%B4)
 * [트레이너] (https://github.com/Hunnywind/BigGuild/wiki/%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%84%88)
+
+##다운로드
+* [마임맨] (https://www.dropbox.com/s/ku0a1bozvoav0vf/Pokemon_122.gif?dl=0)
