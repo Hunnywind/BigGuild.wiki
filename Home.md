@@ -24,6 +24,7 @@
 * [임무] (https://github.com/Hunnywind/BigGuild/wiki/%EC%9E%84%EB%AC%B4)
 * [트레이너] (https://github.com/Hunnywind/BigGuild/wiki/%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%84%88)
 * [추가 목표] (https://github.com/Hunnywind/BigGuild/wiki/%EC%B6%94%EA%B0%80-%EB%AA%A9%ED%91%9C)
+
 ##다운로드
 * [마임맨] (https://www.dropbox.com/s/ku0a1bozvoav0vf/Pokemon_122.gif?dl=0)
 * [151마리] (https://www.dropbox.com/s/odjohzuj3t5bt2o/151.7z?dl=0)
